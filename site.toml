@@ -9,3 +9,23 @@ logo = "assets/logo.svg"
 shloka = "नष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत ।\nस्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव ॥"
 shloka_meaning = "Confusion is gone and memory regained; I stand free of doubt."
 shloka_source = "Bhagavad Gītā 18.73"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Everything you copied, searchable."
+more = "smriti is clipboard history for Vyom: grouped by time, with links, images, code and commands told apart by colour, thumbnails for images, a full preview and pins for what you keep."
+still = "assets/tour/still.webp"   # the panel alone, on M82 (until its tour is made)
+
+[[ideas]]
+title = "Told apart by colour"
+text = "Links, code and commands each look like what they are."
+icon = "look"
+
+[[ideas]]
+title = "Images as thumbnails"
+text = "See the picture, not a file name."
+icon = "eye"
+
+[[ideas]]
+title = "Pin what matters"
+text = "Pin what you want to keep."
+icon = "file"
