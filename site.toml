@@ -29,3 +29,38 @@ icon = "eye"
 title = "Pin what matters"
 text = "Pin what you want to keep."
 icon = "file"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh smriti /home/yash/.cache/vayu-tours/wt-pub/smriti); times in seconds
+[tour]
+len = 29
+label = "A 29 second tour of smriti: your clipboard, one key, told apart at a glance, pins stay on top, search it"
+
+[[tour.chapters]]
+t = 0
+name = "smriti"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Your clipboard, one key"
+keys = ["Super", "M"]
+
+[[tour.chapters]]
+t = 10.8
+name = "Told apart at a glance"
+keys = ["j", "k"]
+
+[[tour.chapters]]
+t = 14.6
+name = "Pins stay on top"
+keys = ["m"]
+
+[[tour.chapters]]
+t = 17.0
+name = "Search it"
+keys = ["i"]
+
+[[tour.chapters]]
+t = 24.4
+name = "Install"
+keys = []
